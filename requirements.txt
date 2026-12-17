@@ -1,0 +1,6 @@
+numpy
+matplotlib
+gymnasium[toy-text]
+Pillow
+jupyter
+ipython
